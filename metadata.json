@@ -1,0 +1,6 @@
+{
+  "name": "Lopez Capture",
+  "description": "Aplicación móvil para captura estandarizada de fotos de espacios interiores y exteriores y exportación de paquetes ZIP listos para generar maquetas 3D.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
